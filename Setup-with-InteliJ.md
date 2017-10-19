@@ -1,0 +1,11 @@
+These steps will show you how to register for IntelliJ Ultimate, enable Annotation Processing, and import the Robot's Code from Git. IntelliJ is an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) (integrated development environment) for Java; it provides build tools, tab completion, syntax highlighting, and a bunch of other neat features.
+
+1. Sign up for a GitHub account, give your username to an organization admin
+2. Create an account at [JetBrains](https://account.jetbrains.com/login) *with your school email*
+3. Follow the instructions (in your email) to download and install IntelliJ Ultimate (either via Toolbox or manually)
+4. In the bottom right of the small window, click the gear, click Project Defaults, then Settings
+5. Expand 'Build, Execution, and Deployment', expand 'Compilers', and click on 'Annotation Processing'
+6. Check the box that says 'Enable Annotation Processing' (this enables Lombok)
+7. Click 'Checkout from Version Control' button and click GitHub, sign in
+8. Choose this repo from the list, and choose yes to import the project if it asks
+9. You're in!
