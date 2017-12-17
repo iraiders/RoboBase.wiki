@@ -6,6 +6,6 @@ These steps will show you how to register for IntelliJ Ultimate, enable Annotati
 4. In the bottom right of the small window, click the gear, click Project Defaults, then Settings
 5. Expand 'Build, Execution, and Deployment', expand 'Compilers', and click on 'Annotation Processing'
 6. Check the box that says 'Enable Annotation Processing' (this enables Lombok)
-7. Click 'Checkout from Version Control' button and click GitHub, sign in
-8. Choose this repo from the list (or any other code link), and choose yes to import the project if it asks
+7. Click 'Checkout from Version Control' button and click Git
+8. Paste the link to the repo you want (this is in the big green 'Clone or Download' button on the repo's main page), and choose yes to import the project if it asks
 9. You're in!
